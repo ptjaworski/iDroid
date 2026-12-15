@@ -163,7 +163,7 @@ jobs:
           chmod -R u+rwX $B
           chmod +x $B/guest-installer/idroid-installd $B/guest-dns/* $B/guest-location/* || true
           tar -cf build/ios/ios.tar -C $B .
-          tar -tf build/ios/ios.tar | head -40
+          tar -tf build/ios/ios.tar | head -40 || true
       - uses: actions/upload-artifact@v7
         with:
           name: ios
