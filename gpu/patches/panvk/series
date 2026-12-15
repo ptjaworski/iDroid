@@ -1,0 +1,10 @@
+panvk-build-the-v10-Valhall-CSF-driver.patch
+panvk-report-shaderOutputLayer-on-v10-and-later.patch
+panfrost-kmod-import-a-dma-buf-whose-exporter-does-n.patch
+vulkan-android-import-an-ANB-s-buffer-from-its-first.patch
+kbase_kmod-map-host-pointer-imports-on-the-GPU-with-.patch
+panvk-host-pointer-imports-are-not-coherent-on-a-GPU.patch
+panvk-copy-no-sync-payloads-through-DRM-syncobjs-on-.patch
+vulkan-android-ask-for-linear-swapchain-buffers-wher.patch
+pan-bi-Restore-VA_MEMORY_ACCESS_FORCE-for-spills-and.patch
+panvk-recompute-input-attachment-conversions-at-each.patch
